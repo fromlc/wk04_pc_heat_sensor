@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="wk04_pc_heat_sensor.vcxproj" Id="3b8de895-3254-4a07-9355-537c470e3629" />
+</Solution>
