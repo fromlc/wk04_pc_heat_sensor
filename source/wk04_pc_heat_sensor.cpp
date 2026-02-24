@@ -88,7 +88,6 @@ public:
 	PC() {}
 
 	int getTemp() const { return hs.getTemp(); }
-	void setTemp(int t) { hs.setTemp(t); }
 
 	void setPowerOn() { hs.setTemp(true); }
 	void setPowerOff() { hs.setTemp(false); }
